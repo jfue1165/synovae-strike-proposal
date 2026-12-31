@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Synovae · STRIKE proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#111;overflow:hidden;font-family:'Inter',Arial,sans-serif}
+#viewport{position:fixed;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:1920px;height:1080px;transform-origin:center center;flex:none}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .35s}
+#stage>section.on{opacity:1;visibility:visible}
+#stage>section *{box-sizing:border-box}
+#stage aside{display:none}
+#bar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:10px;background:#111;color:#ddd;font-size:15px;padding:0 12px}
+#bar button{background:#2a2a2a;color:#eee;border:1px solid #444;border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+#bar button.act{background:#a3263a;border-color:#c05a68;color:#fff}
+#bar .sp{flex:1}
+#count{min-width:64px;text-align:center}
+@media (max-width:600px){#bar{gap:6px;font-size:13px}#bar button{padding:7px 10px}}
+#stage>section{padding:0;background:#f8f4ec;font-family:'Inter',Arial,sans-serif;font-variant-numeric:lining-nums;color:#232120}
+#stage>section.light{background:#f8f4ec}
+#stage>section.mist{background:#ebe0d1}
+#stage>section.dark{background:#232120}
+.ph{position:absolute;right:0;top:0;width:960px;height:1080px;object-fit:cover}
+.cov{width:1160px}
+.k{position:absolute;left:128px;top:128px;width:700px;font-size:26px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#a3263a;margin:0}
+#stage>section.dark .k{color:#eba79c}
+.h{position:absolute;left:128px;top:220px;width:720px;font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:108px;line-height:1.02;color:#232120;margin:0}
+#stage>section.dark .h{color:#f8f4ec}
+.h i{color:#a3263a}
+#stage>section.dark .h i{color:#eba79c}
+.num{position:absolute;left:116px;top:230px;width:800px;font-size:230px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#a3263a;margin:0}
+.sub{position:absolute;left:128px;top:520px;width:720px;font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-size:60px;line-height:1.1;color:#232120;margin:0}
+.foot{position:absolute;left:128px;top:860px;width:740px;font-size:44px;line-height:1.25;color:#232120;margin:0}
+#stage>section.dark .foot{color:#e6ddd0}
+.field{position:absolute;right:0;top:0;width:960px;height:1080px;background:#ebe0d1;display:flex;flex-direction:column;justify-content:center;padding:0 128px;box-sizing:border-box}
+.fbig{white-space:nowrap;font-size:150px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#a3263a;margin:0}
+.fsub{font-family:'Fraunces',Georgia,serif;font-size:60px;line-height:1.1;color:#232120;margin:32px 0 0}
+.rf{gap:44px}
+.rw{font-family:'Fraunces',Georgia,serif;font-size:72px;line-height:1;color:#232120;margin:0}
+.rl{font-size:36px;color:#5a524a;margin:8px 0 0}
+.vc{position:absolute;top:0;height:1080px;padding:0 96px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+.dot{display:block;width:72px;height:72px;border-radius:50%}
+.vn{font-family:'Fraunces',Georgia,serif;font-size:150px;line-height:1;color:#232120;margin:40px 0 16px}
+.vl{font-size:44px;color:#232120;margin:0}
+.quote{position:absolute;left:128px;top:260px;width:540px;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:64px;line-height:1.12;color:#f8f4ec;margin:0}
+.brand{position:absolute;left:128px;bottom:128px;width:560px;font-family:'Fraunces',Georgia,serif;font-size:56px;letter-spacing:.08em;color:#f8f4ec;margin:0}
+.thin{font-family:'Inter',Arial,sans-serif;font-size:28px;letter-spacing:.04em;color:#e6ddd0}
+</style>
+</head>
+<body>
+<div id="viewport"><div id="stage">
+<section id="en-1" class="dark">
+<img class="ph cov" src="a/cover.jpg" alt="By a black stove a woman gives her Beagle one fibre stick; the open STRIKE box stands in front" style="object-position:100% center"><p class="k">Your dog keeps scooting<br>across the&nbsp;rug</p><p class="quote">One fibre stick a day<br>firms the stool,<br>so the glands<br>can empty.</p><p class="brand">STRIKE<br><span class="thin"><span style="display:inline-block;line-height:1.4;vertical-align:bottom">The daily fibre stick<br>for dogs that&nbsp;scoot</span></span></p>
+<aside>The problem: the dog drags its rear across the rug. Two small glands under the tail normally empty when a firm stool passes; when the stool is soft, they may not. STRIKE is one long, slim, baked fibre stick a day. Firm, well-formed stool is what we want it to support: the recipe is not set and the chemist has not confirmed it. It is not a dental stick and not a treatment. A dog with swollen, painful or bleeding glands belongs at the vet. The word glands is for this partner deck only, not for the pack or ads. Prepared by Jairo, for partners only. Images are AI concepts.</aside>
+</section>
+<section id="en-2" class="light">
+<p class="k">STRIKE in short</p><p class="h">One stick<br>a&nbsp;day.<br><i>Thirty in a&nbsp;box.</i></p><p class="foot">Nothing to count, nothing to&nbsp;mix.</p><img class="ph" src="a/open.jpg" alt="The open STRIKE box with its red-tipped fibre sticks" style="object-position:center">
+<aside>Planned price €39.90 a month, four months €139.90. STRIKE works if a month’s box costs us €9.86 or less at the lab, and if new customers buy four boxes first. That first order then leaves €32.69. A first order of one box loses €29.09 and pays back on about the third order. The gland product with the most reviews we found is mammaly Easy Squeezy: €49.99 a month, €39.99 on subscription (mammaly.de, 31 Dec 2026). Place in the launch order not decided.</aside>
+</section>
+<section id="en-3" class="light">
+<p class="k">Market proof</p><p class="h">Germans<br>already buy<br>gland&nbsp;chews.</p><p class="foot">Per month, 20&nbsp;kg&nbsp;dog.<br>STRIKE plan: €39.90</p><div class="field"><p class="fbig">€49.99</p><p class="fsub">mammaly&nbsp;chews<span style="display:block;font-family:Inter,Arial,sans-serif;font-size:150px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#a3263a;margin-top:56px">€10.71</span><span style="display:block;margin-top:32px">REAVET&nbsp;chews</span></p></div>
+<aside>Per month for a 20 kg dog, brand pages read 31 Dec 2026. mammaly Easy Squeezy: 120 snacks €49.99, 4 a day = €49.99, €39.99 on subscription, 236 reviews. Tierliebhaber drops: €43.90, 6 a day = €48.78, 90 reviews. Leo Löwenherz hearts: €39.90, 8 a day = €51.76; it sells firm stool and does not name glands. REAVET drops: €24.99 for 140, 2 a day = €10.71. Tales & Tails Bauchpinsler, a general gut snack: €39.99, 4 a day = €10.00, 881 reviews. Demand: about 99 active German ads for “Analdrüsen” in the Meta Ad Library on 31 Dec; German searches are steady, not growing. Downside: the market is split. Three brands sit near €50 and two near €10, so our €39.90 needs the new format and a proper daily portion. mammaly costs about €25 a month up to 10 kg and about €100 over 25 kg, so our price by size is still open.</aside>
+</section>
+<section id="en-4" class="mist">
+<p class="k">The old way</p><p class="h">Up to eight chews a day, counted by&nbsp;hand.</p><p class="foot"><b>STRIKE:</b> always one&nbsp;stick.</p><img class="ph" src="a/old.jpg" alt="A gloved palm full of brown drops beside a plain white tub" style="object-position:center 45%">
+<aside>What owners count out each day for a 20 kg dog: 4 snacks (mammaly), 6 chews sold as “drops” (Tierliebhaber), 8 hearts (Leo Löwenherz). Brand pages, 31 Dec 2026. With STRIKE the stick gets thicker with the dog, so it is always one. One stick a day is our plan; the lab has not confirmed the portion.</aside>
+</section>
+<section id="en-5" class="dark">
+<p class="k">What is new</p><p class="h">A whole day’s fibre.<br><i>In one&nbsp;stick.</i></p><p class="foot">No fibre stick found on zooplus, 31&nbsp;Dec.</p><img class="ph" src="a/first.jpg" alt="Fingers draw one red-tipped stick from the full STRIKE box" style="object-position:center 40%">
+<aside>Checked 31 Dec 2026 on zooplus.de, one shop: everything found for this job was drops, soft chews, tablets or powder. We found no once-a-day fibre stick. Daily sticks do exist for teeth, so the shape is not new; the job is. The three dearer rivals feed about 12 to 16 g a day to a 20 kg dog, a size we judge one stick can hold. The idea can be copied; the box and the after-walk habit are our edge.</aside>
+</section>
+<section id="en-6" class="dark">
+<p class="k">Concept video</p><p class="h">STRIKE in 30&nbsp;seconds.</p><p class="foot"></p><video class="ph" style="object-fit:contain;background:#0a0908" src="a/film_en.mp4" poster="a/poster_en.jpg" muted loop playsinline controls></video>
+<aside>Silent concept film, English and Hungarian versions.</aside>
+</section>
+<section id="en-7" class="light">
+<p class="k">How to use</p><p class="h">Lift the lid.<br>Draw one.<br><i>Give.</i></p><p class="foot">After the walk, every&nbsp;day.</p><img class="ph" src="a/how.jpg" alt="A woman gives her Beagle one stick in the hall after the walk" style="object-position:center 0%">
+<aside>1. Pick the box by dog size: Small, Medium or Large. 2. Keep it by the door. 3. After the walk, lift the lid, draw one stick and give it whole; it is never cut. 4. A refill every 30 days. Fibre needs water, so fresh water stands ready. Water advice and safe chewing are questions for the lab.</aside>
+</section>
+<section id="en-8" class="light">
+<div class="vc" style="left:0px;width:640px;background:#f8f4ec"><span class="dot" style="background:#e0b3b0"></span><p class="vn">Small</p><p class="vl">Up to 10&nbsp;kg</p></div><div class="vc" style="left:640px;width:640px;background:#efe3d6"><span class="dot" style="background:#c05a68"></span><p class="vn">Medium</p><p class="vl">10–25&nbsp;kg</p></div><div class="vc" style="left:1280px;width:640px;background:#e3d2c0"><span class="dot" style="background:#a3263a"></span><p class="vn">Large</p><p class="vl">Over 25&nbsp;kg</p></div><p class="k">Three sizes,<br>always one stick</p>
+<aside>Same box, 30 sticks in each. The stick gets thicker with the dog: about 7, 10 and 14 mm, all 16 cm long. Sizes are placeholders until the lab confirms them. The lab cost, and so the price, may differ by size.</aside>
+</section>
+<section id="en-9" style="background:#f8f4ec;color:#232120;font-family:Inter,Arial,sans-serif;font-weight:400;padding:0;display:block">
+<p style="position:absolute;left:128px;top:128px;margin:0;font-size:26px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#a3263a">Ingredients</p><p style="position:absolute;left:128px;top:220px;width:740px;margin:0;font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:92px;line-height:1.04">What goes into STRIKE.</p><p style="position:absolute;left:128px;bottom:128px;width:720px;margin:0;font-size:44px;line-height:1.25">Our proposal.<br>The lab has not been asked&nbsp;yet.</p><div style="position:absolute;right:0;top:0;width:960px;height:1080px;box-sizing:border-box;padding:0 112px;background:#ebe0d1;display:flex;flex-direction:column;justify-content:center;gap:56px"><div><p style="font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:72px;line-height:1.05;color:#232120;margin:0">Psyllium husk</p><p style="font-size:38px;line-height:1.3;color:#5a524a;margin:10px 0 0">the fibre that firms the stool</p></div><div><p style="font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:72px;line-height:1.05;color:#232120;margin:0">Oat and pumpkin</p><p style="font-size:38px;line-height:1.3;color:#5a524a;margin:10px 0 0">the baked stick itself</p></div><div><p style="font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:72px;line-height:1.05;color:#232120;margin:0">Beetroot dip</p><p style="font-size:38px;line-height:1.3;color:#5a524a;margin:10px 0 0">the red tip</p></div></div>
+<aside style="display:none">All proposed; the lab has not been asked and no recipe exists. Psyllium is already used in Germany for firm stool (Leo Löwenherz Eat and Poop). It swells, so the amount per stick, safe swallowing and water advice are lab questions. Also to confirm: that each ingredient is allowed in EU feed, and grams per size.</aside>
+</section>
+<section id="en-10" class="light">
+<p class="k">What we ask the lab</p><p class="num">€9.86</p><p class="sub">or less for a&nbsp;month’s box of&nbsp;STRIKE</p><p class="foot">Sticks and box&nbsp;included.</p><img class="ph" src="a/work.jpg" alt="Gloved hands dip baked sticks into beet-red glaze" style="object-position:center 45%">
+<aside>One question, asked once, when STRIKE’s turn comes: can you make a month’s box for €9.86 or less? Also to ask: can the lab bake a stick that holds a full day’s fibre and does not snap in the box; how much fibre per size; whether one stick a day is safe to chew and swallow, since psyllium swells, and what water advice it needs; a red dip allowed in EU feed; shelf life once open; the smallest test batch. The €9.86 rests on new customers buying four boxes first. If ads cost €45 per new customer the target falls to €7.80. At a price of €29.90 a month it would be €3.91.</aside>
+</section>
+<section id="en-11" class="light">
+<p class="k">What one order earns</p><p class="num">€32.69</p><p class="sub">planned profit on a first four&#8209;box&nbsp;order</p><p class="foot">One box first: a&nbsp;€29.09&nbsp;loss.</p><img class="ph" src="a/shot.jpg" alt="The STRIKE box, Medium, with one stick leaning against it" style="object-position:center 50%">
+<aside>Planned four-month price €139.90. Lab €39.44 (4 × €9.86, our target, not a quote). VAT, shipping, card fees and packing €22.59. Ads and running costs €45.18. Left €32.69, 25% of net sales. A four-box reorder leaves €77.86, because ads and running costs are charged to new customers only. One box at €39.90 loses €29.09 on a new customer and pays back on about the third order, so ads sell the four-box pack and the subscription keeps the customer. Nobody has yet proven that new customers buy four boxes first. Shipping €9.20 and ads €36.74 per customer are estimates; VAT 7% is to be confirmed.</aside>
+</section>
+<section id="en-12" class="light">
+<p class="k">How we sell</p><p class="h">Four boxes first,<br><i>then the&nbsp;refill.</i></p><p class="foot">Meta ad to our own&nbsp;shop.</p><img class="ph" src="a/refill.jpg" alt="Hands lower a refill bundle of sticks into the STRIKE box" style="object-position:center 40%">
+<aside>Step 1: STRIKE in our own Shopify shop, four-box pack, a €600 Meta ad test; then a monthly refill bundle by subscription, dropped into the same box. We own the customer. Step 2, months 2–3: STRIKE offered at checkout to a second group of buyers. GROUND is also a daily gut product, so STRIKE keeps its own angle, scooting, and must not simply take GROUND buyers. Step 3: a second product joins once STRIKE sells on its own. Place in the launch order not decided. Goals per product: $20k sales a month by month 6, $50k by month 12, $80k by month 18–24.</aside>
+</section>
+<section id="en-13" class="light">
+<p class="k">Launch budget</p><p class="h">What STRIKE costs to&nbsp;launch.</p><p class="foot">Estimates, not quotes.<br>First stock not&nbsp;included.</p><div class="field"><p class="fbig"><span style="font-size:118px">€1,800–3,400</span></p><p class="fsub">one&#8209;off, including a&nbsp;€600&nbsp;ad&nbsp;test</p></div>
+<aside>Lab test batch €430–860; printed lift-lid boxes, first run €300–700; lawyer, one consult €300–1,000; packaging law, year 1 €205; Meta ad test €600. Total €1,835–3,365, rounded on the slide. The lift-lid box is not quoted yet and may cost more than a plain pouch. Once live, about €700 a month: ads at $20 a day ≈ €520, Shopify €36, apps €45, content €60–100, packaging law €17.</aside>
+</section>
+<section id="en-14" class="light">
+<p class="k">Phase 2</p><p class="h">Amazon later, not&nbsp;at&nbsp;launch.</p><p class="foot">Own shop first: we keep the&nbsp;buyer’s&nbsp;email.</p><div class="field"><p class="fbig">Month 6</p><p class="fsub">after STRIKE’s launch, on&nbsp;Amazon.de</p></div>
+<aside>From about month 6 after STRIKE’s launch, once monthly boxes show that people come back. Through Synovae Kft.’s own EU seller account, Amazon.de first. Amazon fees are not checked; no Amazon data is used in this deck.</aside>
+</section>
+<section id="en-15" class="light">
+<p class="k">Risks and EU rules</p><p class="h">Four things<br>could stop<br>STRIKE.</p><div class="field rf"><div class="ri"><p class="rw">Repeat</p><p class="rl">one&#8209;box buyers must come back</p></div><div class="ri"><p class="rw">Price</p><p class="rl">two rivals: about €10 a&nbsp;month</p></div><div class="ri"><p class="rw">Fibre</p><p class="rl">must be safe to swallow</p></div><div class="ri"><p class="rw">Wording</p><p class="rl">no illness claims</p></div></div>
+<aside>Repeat: STRIKE earns only if new customers buy four boxes, or if one-box buyers reorder at least twice. Price: three brands sell near €50 a month, but REAVET and Tales & Tails cost about €10, and Tales & Tails shows the strongest sales proof. Fibre: psyllium swells, so chewing, swallowing and water advice are lab questions. Wording: EU feed law (Reg. 767/2009, Art. 13) bars claims to treat or prevent illness, so inflamed or blocked glands stay off the pack and the ads, even though some rivals use such words. “Supports firm, well-formed stool” and “for dogs that scoot” are checked once by a lawyer before launch. Also to watch: GROUND is a daily gut product too, so STRIKE needs its own ad angle.</aside>
+</section>
+<section id="en-16" class="dark">
+<p class="k">From here</p><p class="h">GROUND first. <i>STRIKE when its turn&nbsp;comes.</i></p><p class="foot">Then one lab price: €9.86&nbsp;or&nbsp;less.</p><img class="ph" src="a/end.jpg" alt="A Beagle sits beside the STRIKE box on birch logs" style="object-position:center 100%">
+<aside>1. GROUND launches: test order, then first ads. 2. Agree STRIKE’s place in the launch order (STILL, COIL and DUO are already in line; CRISP and MALLOW are not placed yet). 3. STRIKE’s turn: one lab question, €9.86 or less for a month’s box, and whether one baked stick can hold the day’s fibre. 4. If the price works: a small test batch. 5. STRIKE goes live in our shop with a €600 Meta ad test. Prepared by Jairo, for partners only.</aside>
+</section>
+<section id="hu-1" class="dark" lang="hu">
+<img class="ph cov" src="a/cover.jpg" alt="Fekete kályha mellett egy nő rostrudat ad beagle-jének; előttük a nyitott STRIKE doboz" style="object-position:100% center"><p class="k">A kutyád folyton szánkázik<br>a&nbsp;szőnyegen</p><p class="quote">Napi egy rostrúd formáltabbá teszi a&nbsp;székletet, így a&nbsp;mirigyek ki tudnak&nbsp;ürülni.</p><p class="brand">STRIKE<br><span class="thin"><span style="display:inline-block;line-height:1.4;vertical-align:bottom">Napi rostrúd szőnyegen<br>szánkázó&nbsp;kutyáknak</span></span></p>
+<aside>A probléma: a kutya a szőnyegen húzza a fenekét. A farok alatti két kis bűzmirigy rendesen akkor ürül ki, amikor formált széklet halad el mellette; ha a széklet lágy, ez elmaradhat. A STRIKE napi egy hosszú, vékony, sütött rostrúd. A formált széklet támogatása a célunk: a recept még nincs meg, és a vegyész még nem erősítette meg. Nem fogápoló rúd és nem kezelés. Duzzadt, fájdalmas vagy vérző mirigyekkel állatorvoshoz kell menni. A mirigy szó csak ebben a partneri anyagban szerepel, a csomagoláson és a hirdetésekben nem. Készítette: Jairo, csak partnereknek. A képek MI-koncepciók.</aside>
+</section>
+<section id="hu-2" class="light" lang="hu">
+<p class="k">A STRIKE röviden</p><p class="h">Napi<br>egy&nbsp;rúd.<br><i>Dobozonként harminc.</i></p><p class="foot">Nem kell számolni,<br>nem kell&nbsp;keverni.</p><img class="ph" src="a/open.jpg" alt="A nyitott STRIKE doboz piros végű rostrudakkal" style="object-position:center">
+<aside>Tervezett ár havi 39,90 €, négy hónapra 139,90 €. A STRIKE akkor működik, ha egy havi doboz a labornál legfeljebb 9,86 €, és ha az új vásárlók elsőre négy dobozt vesznek. Így az első rendelésből 32,69 € marad. Az egydobozos első rendelés 29,09 € veszteség, és nagyjából a harmadik rendelésnél térül meg. A legtöbb értékeléssel rendelkező bűzmirigy-termék, amit találtunk, a mammaly Easy Squeezy: havi 49,99 €, előfizetéssel 39,99 € (mammaly.de, 2026. dec. 31.). A bevezetési sorrendben a helye még nincs eldöntve.</aside>
+</section>
+<section id="hu-3" class="light" lang="hu">
+<p class="k">Piaci bizonyíték</p><p class="h">A németek már<br>vesznek falatot<br>a&nbsp;bűzmirigyre.</p><p class="foot">Havonta, 20&nbsp;kg&#8209;os&nbsp;kutya.<br>STRIKE&#8209;terv: 39,90&nbsp;€</p><div class="field"><p class="fbig">49,99&nbsp;€</p><p class="fsub">mammaly&nbsp;falat<span style="display:block;font-family:Inter,Arial,sans-serif;font-size:150px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#a3263a;margin-top:56px">10,71&nbsp;€</span><span style="display:block;margin-top:32px">REAVET&nbsp;falat</span></p></div>
+<aside>Havonta, 20 kg-os kutyára, a márkák oldalai alapján, 2026. dec. 31. mammaly Easy Squeezy: 120 falat 49,99 €, napi 4 = 49,99 €, előfizetéssel 39,99 €, 236 értékelés. Tierliebhaber: 43,90 €, napi 6 = 48,78 €, 90 értékelés. Leo Löwenherz szívecskék: 39,90 €, napi 8 = 51,76 €; formált székletet ígér, a mirigyeket nem említi. REAVET: 24,99 € 140 darab, napi 2 = 10,71 €. Tales & Tails Bauchpinsler, általános bélrendszeri falat: 39,99 €, napi 4 = 10,00 €, 881 értékelés. Kereslet: dec. 31-én kb. 99 aktív német hirdetés az „Analdrüsen” szóra a Meta hirdetéstárában; a német keresések stabilak, nem nőnek. Hátrány: a piac kettévált. Három márka 50 € körül, kettő 10 € körül van, ezért a 39,90 €-hoz kell az új forma és a megfelelő napi adag. A mammaly 10 kg-ig kb. havi 25 €, 25 kg felett kb. 100 €, ezért a méret szerinti árunk még nyitott.</aside>
+</section>
+<section id="hu-4" class="mist" lang="hu">
+<p class="k">A régi módszer</p><p class="h">Naponta akár<br>nyolc falat, egyenként kiszámolva.</p><p class="foot"><b>STRIKE:</b> mindig egy&nbsp;rúd.</p><img class="ph" src="a/old.jpg" alt="Kesztyűs tenyér tele barna falatokkal, mellette egy sima fehér doboz" style="object-position:center 45%">
+<aside>Amit a gazdik naponta kiszámolnak egy 20 kg-os kutyának: 4 falat (mammaly), 6 falat (Tierliebhaber), 8 szívecske (Leo Löwenherz). A márkák oldalai, 2026. dec. 31. A STRIKE-nál a rúd a kutyával vastagszik, ezért mindig egy kell. A napi egy rúd a tervünk; a labor az adagot még nem erősítette meg.</aside>
+</section>
+<section id="hu-5" class="dark" lang="hu">
+<p class="k">Ami új benne</p><p class="h">Egész napi<br>rostadag.<br><i>Egyetlen rúdban.</i></p><p class="foot">Rostrudat nem találtunk a&nbsp;zooplus oldalán, dec.&nbsp;31.</p><img class="ph" src="a/first.jpg" alt="Ujjak kihúznak egy piros végű rudat a teli STRIKE dobozból" style="object-position:center 40%">
+<aside>Ellenőrizve 2026. dec. 31-én a zooplus.de oldalán, egy boltban: erre a célra csak falatokat, puha rágókat, tablettákat és port találtunk. Napi egy rostrudat nem. Fogápolásra léteznek napi rudak, tehát nem a forma új, hanem a feladat. A három drágább versenytárs napi kb. 12–16 g-ot ad egy 20 kg-os kutyának; megítélésünk szerint ennyi egy rúdban elfér. Az ötlet másolható; az előnyünk a doboz és a séta utáni szokás.</aside>
+</section>
+<section id="hu-6" class="dark" lang="hu">
+<p class="k">Koncepcióvideó</p><p class="h">A STRIKE<br>fél percben.</p><p class="foot"></p><video class="ph" style="object-fit:contain;background:#0a0908" src="a/film_hu.mp4" poster="a/poster_hu.jpg" muted loop playsinline controls></video>
+<aside>Hang nélküli koncepciófilm, angol és magyar változatban.</aside>
+</section>
+<section id="hu-7" class="light" lang="hu">
+<p class="k">Használat</p><p class="h">Kinyitod.<br>Kihúzol egyet.<br><i>Odaadod.</i></p><p class="foot">Séta után, minden&nbsp;nap.</p><img class="ph" src="a/how.jpg" alt="Egy nő séta után rudat ad beagle-jének az előszobában" style="object-position:center 0%">
+<aside>1. Válaszd ki a dobozt a kutya mérete szerint: Small, Medium vagy Large. 2. Tartsd az ajtó mellett. 3. Séta után emeld le a fedelet, húzz ki egy rudat, és add oda egészben; soha nem kell vágni. 4. 30 naponta utántöltő. A rosthoz víz kell, ezért mindig legyen friss víz. A vízre vonatkozó tanács és a biztonságos rágás a laborhoz intézett kérdés.</aside>
+</section>
+<section id="hu-8" class="light" lang="hu">
+<div class="vc" style="left:0px;width:640px;background:#f8f4ec"><span class="dot" style="background:#e0b3b0"></span><p class="vn">Small</p><p class="vl">10&nbsp;kg&#8209;ig</p></div><div class="vc" style="left:640px;width:640px;background:#efe3d6"><span class="dot" style="background:#c05a68"></span><p class="vn">Medium</p><p class="vl">10–25&nbsp;kg</p></div><div class="vc" style="left:1280px;width:640px;background:#e3d2c0"><span class="dot" style="background:#a3263a"></span><p class="vn">Large</p><p class="vl">25&nbsp;kg felett</p></div><p class="k">Három méret,<br>mindig egy rúd</p>
+<aside>Ugyanaz a doboz, mindegyikben 30 rúd. A rúd a kutyával vastagszik: kb. 7, 10 és 14 mm, mind 16 cm hosszú. A méretek ideiglenesek, amíg a labor meg nem erősíti őket. A laborköltség, és így az ár is, méretenként eltérhet.</aside>
+</section>
+<section id="hu-9" lang="hu" style="background:#f8f4ec;color:#232120;font-family:Inter,Arial,sans-serif;font-weight:400;padding:0;display:block">
+<p style="position:absolute;left:128px;top:128px;margin:0;font-size:26px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#a3263a">Összetevők</p><p style="position:absolute;left:128px;top:220px;width:740px;margin:0;font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:92px;line-height:1.04">Ebből áll a&nbsp;STRIKE.</p><p style="position:absolute;left:128px;bottom:128px;width:720px;margin:0;font-size:44px;line-height:1.25">A mi javaslatunk.<br>A labort még nem&nbsp;kérdeztük.</p><div style="position:absolute;right:0;top:0;width:960px;height:1080px;box-sizing:border-box;padding:0 112px;background:#ebe0d1;display:flex;flex-direction:column;justify-content:center;gap:56px"><div><p style="font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:72px;line-height:1.05;color:#232120;margin:0">Útifűmaghéj</p><p style="font-size:38px;line-height:1.3;color:#5a524a;margin:10px 0 0">a rost, amely formáltabbá teszi a&nbsp;székletet</p></div><div><p style="font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:72px;line-height:1.05;color:#232120;margin:0">Zab és sütőtök</p><p style="font-size:38px;line-height:1.3;color:#5a524a;margin:10px 0 0">maga a sült rúd</p></div><div><p style="font-family:'Fraunces',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:72px;line-height:1.05;color:#232120;margin:0">Céklamáz</p><p style="font-size:38px;line-height:1.3;color:#5a524a;margin:10px 0 0">a piros vége</p></div></div>
+<aside style="display:none">Mind javaslat; a labort még nem kérdeztük, és recept sincs. Az útifűmaghéjat Németországban már használják a széklet formáltságához (Leo Löwenherz Eat and Poop). Megduzzad, ezért a rudankénti mennyiség, a biztonságos nyelés és a vízfogyasztási tanács a laborhoz intézett kérdés. Megerősítendő az is, hogy minden összetevő engedélyezett-e az uniós takarmányban, és hány gramm kell méretenként.</aside>
+</section>
+<section id="hu-10" class="light" lang="hu">
+<p class="k">Mit kérünk a labortól</p><p class="num">9,86&nbsp;€</p><p class="sub">vagy kevesebb egy havi STRIKE&nbsp;dobozért</p><p class="foot">A rudakkal és a dobozzal&nbsp;együtt.</p><img class="ph" src="a/work.jpg" alt="Kesztyűs kezek sült rudakat mártanak céklapiros mázba" style="object-position:center 45%">
+<aside>Egy kérdés, egyszer, amikor a STRIKE sorra kerül: elkészíthető-e egy havi doboz legfeljebb 9,86 €-ért? Még kérdezendő: tud-e a labor olyan rudat sütni, amelyben elfér az egész napi rost, és nem törik el a dobozban; mennyi rost kell méretenként; biztonságosan rágható és nyelhető-e napi egy rúd, mivel az útifűmaghéj megduzzad, és milyen vízfogyasztási tanács kell; uniós takarmányban engedélyezett piros bevonat; eltarthatóság felnyitás után; a legkisebb próbagyártás. A 9,86 € arra épül, hogy az új vásárlók elsőre négy dobozt vesznek. Ha a hirdetés új vásárlónként 45 €, a cél 7,80 €-ra csökken. Havi 29,90 €-s árnál 3,91 € lenne.</aside>
+</section>
+<section id="hu-11" class="light" lang="hu">
+<p class="k">Mit hoz egy rendelés</p><p class="num">32,69&nbsp;€</p><p class="sub">tervezett nyereség egy első, négydobozos&nbsp;rendelésen</p><p class="foot">Egy dobozzal kezdve: 29,09&nbsp;€&nbsp;veszteség.</p><img class="ph" src="a/shot.jpg" alt="A STRIKE doboz, Medium, nekitámasztva egy rúd" style="object-position:center 50%">
+<aside>Tervezett ár négy hónapra 139,90 €. Labor 39,44 € (4 × 9,86 €, célár, nem árajánlat). Áfa, szállítás, kártyadíj és csomagolás 22,59 €. Hirdetés és működés 45,18 €. Marad 32,69 €, a nettó árbevétel 25%-a. Egy négydobozos újrarendelés 77,86 €-t hoz, mert a hirdetést és a működést csak az új vásárlókra számoljuk. Egy doboz 39,90 €-ért új vásárlónál 29,09 € veszteség, és nagyjából a harmadik rendelésnél térül meg, ezért a hirdetés a négydobozos csomagot adja el, az előfizetés pedig megtartja a vásárlót. Még senki sem igazolta, hogy az új vásárlók elsőre négy dobozt vesznek. A 9,20 €-s szállítás és a vásárlónkénti 36,74 €-s hirdetés becslés; a 7% áfa megerősítendő.</aside>
+</section>
+<section id="hu-12" class="light" lang="hu">
+<p class="k">Így adjuk el</p><p class="h">Először<br>négy doboz,<br><i>aztán az<br>utántöltő.</i></p><p class="foot">Meta&#8209;hirdetés, saját&nbsp;bolt.</p><img class="ph" src="a/refill.jpg" alt="Kezek utántöltő köteget engednek a STRIKE dobozba" style="object-position:center 40%">
+<aside>1. lépés: STRIKE a saját Shopify-boltunkban, négydobozos csomag, 600 €-s Meta-hirdetési teszt; utána havi utántöltő köteg előfizetéssel, ugyanabba a dobozba. A vevőkapcsolat nálunk marad. 2. lépés, 2–3. hónap: a pénztárnál egy második vásárlói körnek is ajánljuk a STRIKE-ot. A GROUND is napi bélrendszeri termék, ezért a STRIKE megtartja a saját témáját, a szánkázást, és nem veheti el egyszerűen a GROUND vásárlóit. 3. lépés: egy második termék csatlakozik, ha a STRIKE önállóan is fogy. A bevezetési sorrendben a helye még nincs eldöntve. Cél termékenként: havi 20 ezer $ a 6. hónapra, 50 ezer $ a 12.-re, 80 ezer $ a 18–24.-re.</aside>
+</section>
+<section id="hu-13" class="light" lang="hu">
+<p class="k">Indulási költségvetés</p><p class="h">A&nbsp;STRIKE<br>indítása<br>ennyibe&nbsp;kerül.</p><p class="foot">Becslések, nem árajánlatok.<br>Az első készlet nincs&nbsp;benne.</p><div class="field"><p class="fbig"><span style="font-size:118px">1800–3400&nbsp;€</span></p><p class="fsub">egyszeri, 600&nbsp;€&#8209;s<br>hirdetési teszttel&nbsp;együtt</p></div>
+<aside>Próbagyártás 430–860 €; nyomott fedeles dobozok, első sorozat 300–700 €; ügyvéd, egy konzultáció 300–1000 €; csomagolási törvény, 1. év 205 €; Meta-hirdetési teszt 600 €. Összesen 1835–3365 €, a dián kerekítve. A fedeles dobozra még nincs árajánlat, és drágább lehet, mint egy sima tasak. Indulás után kb. havi 700 €: hirdetés napi 20 $ ≈ 520 €, Shopify 36 €, alkalmazások 45 €, tartalom 60–100 €, csomagolási törvény 17 €.</aside>
+</section>
+<section id="hu-14" class="light" lang="hu">
+<p class="k">2. fázis</p><p class="h">Amazon később, nem&nbsp;induláskor.</p><p class="foot">Előbb saját bolt: a&nbsp;vevő e&#8209;mail&#8209;címe nálunk&nbsp;marad.</p><div class="field"><p class="fbig">6. hónap</p><p class="fsub">a STRIKE indulása után, az&nbsp;Amazon.de&#8209;n</p></div>
+<aside>Nagyjából a STRIKE indulása utáni 6. hónaptól, ha a havi dobozok igazolják a visszatérést. A Synovae Kft. saját uniós eladói fiókjával, először az Amazon.de-n. Az Amazon-díjakat nem ellenőriztük; a prezentáció nem használ Amazon-adatot.</aside>
+</section>
+<section id="hu-15" class="light" lang="hu">
+<p class="k">Kockázatok és uniós szabályok</p><p class="h">Négy dolog állíthatja meg a&nbsp;STRIKE&#8209;ot.</p><div class="field rf"><div class="ri"><p class="rw">Újrarendelés</p><p class="rl">egy doboz nem&nbsp;elég</p></div><div class="ri"><p class="rw">Ár</p><p class="rl">két versenytárs: havi kb. 10&nbsp;€</p></div><div class="ri"><p class="rw">Rost</p><p class="rl">biztonságosan nyelhető legyen</p></div><div class="ri"><p class="rw">Szöveg</p><p class="rl">betegségre utaló állítás tilos</p></div></div>
+<aside>Újrarendelés: a STRIKE csak akkor hoz nyereséget, ha az új vásárlók négy dobozt vesznek, vagy ha az egydobozos vevők legalább kétszer újrarendelnek. Ár: három márka havi 50 € körül árul, de a REAVET és a Tales & Tails kb. 10 €, és a Tales & Tails eladásai a legjobban igazoltak. Rost: az útifűmaghéj megduzzad, ezért a rágás, a nyelés és a vízfogyasztási tanács a laborhoz intézett kérdés. Szöveg: az uniós takarmányjog (767/2009/EK rendelet, 13. cikk) tiltja a betegség kezelésére vagy megelőzésére utaló állítást, ezért a gyulladt vagy eltömődött mirigy nem kerül a dobozra és a hirdetésekbe, bár egyes versenytársak használnak ilyen szavakat. A „támogatja a formált székletet” és a „szánkázó kutyáknak” szöveget indulás előtt egy ügyvéd egyszer ellenőrzi. Erre is figyelünk: a GROUND is napi bélrendszeri termék, ezért a STRIKE-nak saját hirdetési téma kell.</aside>
+</section>
+<section id="hu-16" class="dark" lang="hu">
+<p class="k">Innen tovább</p><p class="h">Előbb a<br>GROUND.<br><i>A&nbsp;STRIKE,<br>amikor<br>sorra kerül.</i></p><p class="foot">Utána egy laborár: legfeljebb&nbsp;9,86&nbsp;€.</p><img class="ph" src="a/end.jpg" alt="Egy beagle ül a nyírfarönkökön álló STRIKE doboz mellett" style="object-position:center 100%">
+<aside>1. Elindul a GROUND: próbarendelés, majd az első hirdetések. 2. Megállapodunk a STRIKE helyéről a bevezetési sorrendben (a STILL, a COIL és a DUO már sorban áll; a CRISP és a MALLOW helye még nyitott). 3. A STRIKE sorra kerül: egy laborkérdés, legfeljebb 9,86 € egy havi dobozért, és hogy egy sült rúdban elfér-e az egész napi rost. 4. Ha az ár megfelel: kis próbagyártás. 5. A STRIKE elindul a boltunkban, 600 €-s Meta-hirdetési teszttel. Készítette: Jairo, csak partnereknek.</aside>
+</section>
+</div></div>
+<div id="bar">
+<button id="en" aria-label="English">EN</button><button id="hu" aria-label="Magyar">HU</button>
+<span class="sp"></span>
+<button id="prev" aria-label="Previous slide">&#8592;</button><span id="count"></span><button id="next" aria-label="Next slide">&#8594;</button>
+<span class="sp"></span>
+<button id="fs" aria-label="Full screen">&#9974;</button>
+</div>
+<script>
+(function(){
+  var all=[].slice.call(document.querySelectorAll('#stage>section'));
+  var lang='en', idx=0;
+  function list(){return all.filter(function(s){return s.id.indexOf(lang+'-')===0});}
+  function fit(){var v=document.getElementById('viewport');var k=Math.min(v.clientWidth/1920,v.clientHeight/1080);document.getElementById('stage').style.transform='scale('+k+')';}
+  function show(){
+    var L=list(); if(idx<0)idx=0; if(idx>=L.length)idx=L.length-1;
+    all.forEach(function(s){s.classList.remove('on');s.querySelectorAll('video').forEach(function(v){v.pause();});});
+    var cur=L[idx]; cur.classList.add('on');
+    cur.querySelectorAll('video').forEach(function(v){try{v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}});
+    document.getElementById('count').textContent=(idx+1)+' / '+L.length;
+    document.getElementById('en').classList.toggle('act',lang==='en');
+    document.getElementById('hu').classList.toggle('act',lang==='hu');
+    document.documentElement.lang=lang;
+    try{history.replaceState(null,'','#'+lang+'-'+(idx+1));}catch(e){}
+  }
+  function go(d){idx+=d;show();}
+  function fromHash(){var m=/^#(en|hu)-(\d+)$/.exec(location.hash); if(m){lang=m[1];idx=parseInt(m[2],10)-1;return true;}return false;}
+  fromHash();
+  window.addEventListener('hashchange',function(){if(fromHash())show();});
+  document.getElementById('prev').onclick=function(){go(-1)};
+  document.getElementById('next').onclick=function(){go(1)};
+  document.getElementById('en').onclick=function(){lang='en';show()};
+  document.getElementById('hu').onclick=function(){lang='hu';show()};
+  document.getElementById('fs').onclick=function(){var d=document.documentElement;if(!document.fullscreenElement){(d.requestFullscreen||d.webkitRequestFullscreen||function(){}).call(d);}else{document.exitFullscreen();}};
+  document.addEventListener('keydown',function(e){if(['ArrowRight','PageDown',' '].indexOf(e.key)>-1){e.preventDefault();go(1);}else if(['ArrowLeft','PageUp'].indexOf(e.key)>-1){e.preventDefault();go(-1);}});
+  var x0=null;document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null;},{passive:true});
+  window.addEventListener('resize',fit); fit(); show();
+})();
+</script>
+</body>
+</html>
